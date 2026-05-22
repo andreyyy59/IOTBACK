@@ -1,0 +1,74 @@
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:07 p. m. [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:07 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +25ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:07 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:07 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:07 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:07 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +810ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +6ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSeedModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTelemetryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSensorsModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAlertsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDevicesModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/api}:[39m[38;5;3m +248ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api, GET} route[39m[38;5;3m +5ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDevicesController {/api/devices}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/templates, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/templates/:template/variables, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/zone/:zone, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/template/:template, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/location/:location, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/status/:status, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/with-telemetry, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/deviceId/:deviceId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/:id, PUT} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/deviceId/:deviceId/values, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/deviceId/:deviceId/status, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/devices/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTelemetryController {/api/telemetry}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry/bulk, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry/device/:deviceId, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry/device/:deviceId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry/device/:deviceId/variable/:variable, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry/device/:deviceId/latest, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry/device/:deviceId/latest-values, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry/device/:deviceId/stats/:variable, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry/device/:deviceId/timeseries, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry/sensor/:sensorId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry/device/:deviceId/range, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/telemetry/sensor/:sensorId/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSensorsController {/api/sensors}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sensors, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sensors, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sensors/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sensors/device/:deviceId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sensors/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sensors/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAlertsController {/api/alerts}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/alerts, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/alerts, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/alerts/counts, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/alerts/device/:deviceId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/alerts/severity/:severity, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/alerts/:id/acknowledge, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:08 p. m. [32m    LOG[39m [38;5;3m[SeedService] [39m[32mIniciando seed de la base de datos...[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:10 p. m. [32m    LOG[39m [38;5;3m[SeedService] [39m[32m13 dispositivos actualizados con valores en tiempo real[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:10 p. m. [32m    LOG[39m [38;5;3m[SeedService] [39m[32mSeed completado exitosamente.[39m
+[32m[Nest] 7348  - [39m13/05/2026, 9:12:10 p. m. [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +2ms[39m
+IoT Central API running on http://localhost:3000
